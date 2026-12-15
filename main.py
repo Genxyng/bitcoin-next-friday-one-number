@@ -1,16 +1,10 @@
-"""Bitcoin Next Friday: one number, one reason.
+"""Writes my BTC call for Friday 18 Dec 2026 to entry.txt.
 
-Writes a single line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt
-outside the grader): an exact BTC USD call for Friday 18 Dec 2026 and the
-one concrete reason behind it.
-
-The call, as of 15 Dec 2026: BTC has flushed from $50,433 (9 Dec) to below
-$45,000, down about 5% on the day, with the Fear & Greed index at 5-6 and
-the dollar index near 106. That is capitulation positioning, not a fresh
-trend leg: shorts are crowded into extreme fear, and pre-holiday books are
-thin, so covering into Friday's options expiry lifts price harder than
-spot buying would. The number sits below the $48k-$50k zone where trapped
-dip-buyers from the slide will sell, so the squeeze stalls there.
+The thinking is simple. Price flushed from $50,433 to under $45,000,
+Fear and Greed dropped to 5, and shorts got crowded. Covering into
+Friday expiry on thin holiday liquidity should push it back up, but
+the $48k to $50k area is full of trapped dip buyers, so that is where
+I expect it to stall.
 """
 
 import os
